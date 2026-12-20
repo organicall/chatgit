@@ -643,7 +643,7 @@ Answer the query clearly and accurately:"""
         temp = determine_temperature(query)
         
         completion = session.llm_client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
             messages=chat_messages,
             temperature=temp,
             max_tokens=2048,

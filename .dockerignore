@@ -1,0 +1,10 @@
+.git
+.env
+venv
+env
+__pycache__
+*.pyc
+.DS_Store
+chatgit-react/frontend/node_modules
+chatgit-react/frontend/dist
+workspace
