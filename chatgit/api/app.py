@@ -171,6 +171,10 @@ app.add_middleware(
 
 # --- Endpoints ---
 
+@app.get("/")
+async def root():
+    return {"status": "active", "service": "ChatGIT API"}
+
 @app.get("/api/health")
 async def health_check():
     return {"status": "active"}
