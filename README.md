@@ -1,9 +1,3 @@
----
-title: ChatGIT API
-sdk: docker
-app_port: 7860
----
-
 # ChatGIT
 
 **AI-Powered Code Analysis & Chat Interface for GitHub Repositories**
